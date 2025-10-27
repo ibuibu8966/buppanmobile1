@@ -4,7 +4,8 @@
       "Bash(git remote add:*)",
       "Bash(git add:*)",
       "Bash(git commit -m \"$(cat <<''EOF''\nComplete BUPPAN MOBILE landing page with neon/cyber design\n\n- Implement full landing page with Hero, Pricing, Features, FAQ, CTA sections\n- Add all legal pages (Terms, Privacy Policy, Tokushoho, Telecom)\n- Apply blue neon/cyber theme with custom CSS variables\n- Add background images to Pricing and Features sections\n- Update all company information (representative, contact details)\n- Add telecom business registration number (A-07-22969)\n- Include PDF receipt notification for telecom registration\n- Implement responsive design for mobile, tablet, and desktop\n- Create reusable Card and Button components with neon effects\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nImprove mobile responsiveness for all sections\n\n- Optimize font sizes for mobile devices (sm: and md: breakpoints)\n- Add strategic line breaks for better text flow on small screens\n- Adjust spacing and padding for mobile layouts\n- Update Hero section: smaller title and catchphrase text\n- Update Pricing section: vertical tab layout on mobile\n- Update Features section: smaller card text and network info\n- Update FAQ section: compact question/answer layout\n- Update CTA section: optimized button and text sizing\n- Use whitespace-nowrap for prices to prevent awkward breaks\n- Implement responsive grid and flex layouts throughout\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
     ],
     "deny": [],
     "ask": []
