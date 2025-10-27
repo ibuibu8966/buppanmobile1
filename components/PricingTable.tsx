@@ -34,23 +34,23 @@ export const PricingTable: React.FC = () => {
       <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background" />
 
       <div className="max-w-7xl mx-auto relative z-10">
-        <div className="text-center mb-12">
-          <div className="inline-block bg-gradient-to-b from-background/80 via-background/90 to-transparent py-6 px-8 rounded-3xl">
-            <h2 className="text-4xl md:text-6xl font-bold mb-4">
+        <div className="text-center mb-8 md:mb-12">
+          <div className="inline-block bg-gradient-to-b from-background/80 via-background/90 to-transparent py-4 md:py-6 px-4 md:px-8 rounded-3xl">
+            <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-2 md:mb-4">
               <span className="neon-text-cyan">料金プラン</span>
             </h2>
-            <p className="text-gray-400 text-lg">
-              全プラン音声＋SMS込み・税込価格
+            <p className="text-gray-400 text-sm sm:text-base md:text-lg">
+              全プラン音声＋SMS込み・<br className="sm:hidden" />税込価格
             </p>
           </div>
         </div>
 
         {/* Tab switcher */}
-        <div className="flex justify-center mb-12">
-          <div className="inline-flex bg-card-bg rounded-2xl p-2 border-2 border-card-border">
+        <div className="flex justify-center mb-8 md:mb-12">
+          <div className="inline-flex flex-col sm:flex-row bg-card-bg rounded-2xl p-2 border-2 border-card-border w-full max-w-md sm:max-w-none sm:w-auto">
             <button
               onClick={() => setActiveTab('standard')}
-              className={`px-8 py-3 rounded-xl font-semibold transition-all duration-300 ${
+              className={`px-4 sm:px-6 md:px-8 py-2 sm:py-3 rounded-xl font-semibold text-sm sm:text-base transition-all duration-300 ${
                 activeTab === 'standard'
                   ? 'bg-gradient-to-r from-neon-cyan to-neon-blue text-background shadow-[0_0_20px_rgba(0,217,255,0.5)]'
                   : 'text-gray-400 hover:text-foreground'
@@ -60,26 +60,26 @@ export const PricingTable: React.FC = () => {
             </button>
             <button
               onClick={() => setActiveTab('bulk')}
-              className={`px-8 py-3 rounded-xl font-semibold transition-all duration-300 ${
+              className={`px-4 sm:px-6 md:px-8 py-2 sm:py-3 rounded-xl font-semibold text-sm sm:text-base transition-all duration-300 mt-2 sm:mt-0 ${
                 activeTab === 'bulk'
                   ? 'bg-gradient-to-r from-neon-cyan to-neon-blue text-background shadow-[0_0_20px_rgba(0,217,255,0.5)]'
                   : 'text-gray-400 hover:text-foreground'
               }`}
             >
-              100回線以上（継続）専用
+              100回線以上<br className="sm:hidden" />（継続）専用
             </button>
           </div>
         </div>
 
         {/* Plan description */}
-        <div className="text-center mb-8 max-w-3xl mx-auto">
+        <div className="text-center mb-8 max-w-3xl mx-auto px-2">
           {activeTab === 'bulk' && (
-            <div className="bg-neon-blue/10 border border-neon-blue rounded-2xl p-4 mb-8">
-              <p className="text-neon-blue font-semibold">
-                条件：継続利用＆毎月100回線以上のご契約（法人/代理店向け）
+            <div className="bg-neon-blue/10 border border-neon-blue rounded-2xl p-3 sm:p-4 mb-8">
+              <p className="text-neon-blue font-semibold text-sm sm:text-base">
+                条件：継続利用＆<br className="sm:hidden" />毎月100回線以上の<br className="sm:hidden" />ご契約<br className="sm:hidden" />（法人/代理店向け）
               </p>
-              <p className="text-gray-400 text-sm mt-2">
-                価格ルール：標準価格から税込100円引き（各容量一律）
+              <p className="text-gray-400 text-xs sm:text-sm mt-2">
+                価格ルール：<br className="sm:hidden" />標準価格から<br className="sm:hidden" />税込100円引き<br className="sm:hidden" />（各容量一律）
               </p>
             </div>
           )}

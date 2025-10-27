@@ -81,20 +81,20 @@ export const FAQ: React.FC = () => {
   };
 
   return (
-    <section className="py-20 px-4" id="faq">
+    <section className="py-12 sm:py-16 md:py-20 px-4" id="faq">
       <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-12">
-          <div className="inline-block bg-gradient-to-b from-background/80 via-background/90 to-transparent py-6 px-8 rounded-3xl">
-            <h2 className="text-4xl md:text-6xl font-bold mb-4">
+        <div className="text-center mb-8 md:mb-12">
+          <div className="inline-block bg-gradient-to-b from-background/80 via-background/90 to-transparent py-4 md:py-6 px-4 md:px-8 rounded-3xl">
+            <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-2 md:mb-4">
               <span className="neon-text-cyan">よくある質問</span>
             </h2>
-            <p className="text-gray-400 text-lg">
+            <p className="text-gray-400 text-sm sm:text-base md:text-lg">
               FAQ
             </p>
           </div>
         </div>
 
-        <div className="space-y-4">
+        <div className="space-y-3 sm:space-y-4">
           {faqs.map((faq, index) => (
             <div
               key={index}
@@ -102,9 +102,9 @@ export const FAQ: React.FC = () => {
             >
               <button
                 onClick={() => toggleFAQ(index)}
-                className="w-full text-left p-6 flex justify-between items-center gap-4"
+                className="w-full text-left p-4 sm:p-6 flex justify-between items-center gap-3 sm:gap-4"
               >
-                <h3 className="text-lg font-semibold text-foreground">
+                <h3 className="text-sm sm:text-base md:text-lg font-semibold text-foreground">
                   {faq.question}
                 </h3>
                 <svg
@@ -126,7 +126,7 @@ export const FAQ: React.FC = () => {
                   openIndex === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
                 }`}
               >
-                <div className="px-6 pb-6 text-gray-400 leading-relaxed">
+                <div className="px-4 sm:px-6 pb-4 sm:pb-6 text-sm sm:text-base text-gray-400 leading-relaxed">
                   {faq.answer}
                 </div>
               </div>

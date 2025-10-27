@@ -43,25 +43,25 @@ export const Features: React.FC = () => {
       <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background" />
 
       <div className="max-w-7xl mx-auto relative z-10">
-        <div className="text-center mb-16">
-          <div className="inline-block bg-gradient-to-b from-background/80 via-background/90 to-transparent py-6 px-8 rounded-3xl">
-            <h2 className="text-4xl md:text-6xl font-bold mb-4">
+        <div className="text-center mb-12 md:mb-16">
+          <div className="inline-block bg-gradient-to-b from-background/80 via-background/90 to-transparent py-4 md:py-6 px-4 md:px-8 rounded-3xl">
+            <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-2 md:mb-4">
               <span className="neon-text-blue">特徴</span>
             </h2>
-            <p className="text-gray-400 text-lg">
-              BUPPAN MOBILEが選ばれる理由
+            <p className="text-gray-400 text-sm sm:text-base md:text-lg">
+              BUPPAN MOBILEが<br className="sm:hidden" />選ばれる理由
             </p>
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
           {features.map((feature, index) => (
             <Card key={index} glow>
               <div className="text-center">
-                <h3 className={`text-2xl font-bold mb-3 bg-gradient-to-r ${feature.gradient} bg-clip-text text-transparent`}>
+                <h3 className={`text-lg sm:text-xl md:text-2xl font-bold mb-2 sm:mb-3 bg-gradient-to-r ${feature.gradient} bg-clip-text text-transparent`}>
                   {feature.title}
                 </h3>
-                <p className="text-gray-400 leading-relaxed">
+                <p className="text-sm sm:text-base text-gray-400 leading-relaxed">
                   {feature.description}
                 </p>
               </div>
@@ -70,25 +70,25 @@ export const Features: React.FC = () => {
         </div>
 
         {/* Network info */}
-        <Card className="mt-12 max-w-4xl mx-auto">
+        <Card className="mt-8 sm:mt-12 max-w-4xl mx-auto">
           <div className="text-center">
-            <h3 className="text-2xl font-bold mb-4 text-neon-cyan">安心のドコモ網系MVNO</h3>
-            <div className="grid md:grid-cols-3 gap-6 text-sm text-gray-400">
+            <h3 className="text-xl sm:text-2xl font-bold mb-3 sm:mb-4 text-neon-cyan">安心のドコモ網系MVNO</h3>
+            <div className="grid md:grid-cols-3 gap-4 sm:gap-6 text-xs sm:text-sm text-gray-400">
               <div>
                 <div className="text-neon-blue font-semibold mb-2">提供区域</div>
-                <div>日本国内（ドコモ網エリア準拠）</div>
+                <div>日本国内<br className="sm:hidden" />（ドコモ網エリア準拠）</div>
               </div>
               <div>
                 <div className="text-neon-cyan font-semibold mb-2">緊急通報</div>
-                <div>110/118/119 発信可能</div>
+                <div>110/118/119<br className="sm:hidden" /> 発信可能</div>
               </div>
               <div>
                 <div className="text-neon-light-blue font-semibold mb-2">テザリング</div>
-                <div>可能（端末仕様に依存）</div>
+                <div>可能<br className="sm:hidden" />（端末仕様に依存）</div>
               </div>
             </div>
-            <div className="mt-6 text-xs text-gray-500">
-              速度：ベストエフォート（下り最大375Mbps／上り最大50Mbps想定）
+            <div className="mt-4 sm:mt-6 text-xs text-gray-500">
+              速度：ベストエフォート<br className="sm:hidden" />（下り最大375Mbps／<br className="sm:hidden" />上り最大50Mbps想定）
             </div>
           </div>
         </Card>
